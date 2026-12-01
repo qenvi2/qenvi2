@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**qenvi2/qenvi2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">QENVI</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Independent Developer · Open Source
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About
+
+Interested in software development and open source.
+
+소프트웨어 개발과 오픈소스에 관심이 있습니다.
+
+### Interests
+
+- Discord Applications
+- Software Development
+- Automation & Utilities
+- Open Source
+
+---
+
+<p align="center">
+  <sub>github.com/qenvi2</sub>
+</p>
